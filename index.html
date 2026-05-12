@@ -1,0 +1,106 @@
+<!-- Survey Form Project-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Online Learning Survey Form</h1>
+
+    <p id="description">
+      This survey helps us understand learners' experience, preferences, and challenges with online learning platforms.
+    </p>
+
+    <form id="survey-form">
+
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label id="name-label" for="name">Name (required)</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label id="email-label" for="email">Email (required)</label><br>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required><br><br>
+
+        <label id="number-label" for="number">Age (required)</label><br>
+        <input type="number" id="number" name="age" min="10" max="100" placeholder="Age" required><br><br>
+
+      </fieldset>
+
+      <br>
+
+      <label for="dropdown">
+        Which option best describes your current learning status?
+      </label><br>
+
+      <select id="dropdown" name="learning-status" required>
+        <option value="">Select an option</option>
+        <option value="student">Student</option>
+        <option value="professional">Working Professional</option>
+        <option value="self-learner">Self Learner</option>
+      </select>
+
+      <br><br>
+
+      <p>How do you usually prefer to learn online?</p>
+
+      <label>
+        <input type="radio" name="learning-method" value="video" required>
+        Video lecture
+      </label><br>
+
+      <label>
+        <input type="radio" name="learning-method" value="articles">
+        Articles and blogs
+      </label><br>
+
+      <label>
+        <input type="radio" name="learning-method" value="live">
+        Live classes
+      </label>
+
+      <br><br>
+
+      <p>Which features of online learning do you use? (select all that apply)</p>
+
+      <label>
+        <input type="checkbox" name="features" value="video_lecture">
+        Video lecture
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="features" value="live_classes">
+        Live Classes
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="features" value="recorded_sessions">
+        Recorded Sessions
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="features" value="quizzes">
+        Online Quizzes
+      </label><br>
+
+      <label>
+        <input type="checkbox" name="features" value="discussion_forum">
+        Discussion Forums
+      </label>
+
+      <br><br>
+
+      <label for="comments">Additional Comments or Suggestions:</label><br>
+      <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write your feedback here..."></textarea>
+
+      <br><br>
+
+      <button type="submit" id="submit">Submit</button>
+
+    </form>
+
+  </body>
+</html>
