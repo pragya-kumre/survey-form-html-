@@ -24,7 +24,6 @@ body {
   text-align: center;
   font-size: 2.2rem;
   margin-bottom: 10px;
-  letter-spacing: 1px;
 }
 
 #description {
@@ -32,7 +31,6 @@ body {
   max-width: 650px;
   margin: 0 auto 25px;
   color: #cbd5e1;
-  line-height: 1.5;
 }
 
 /* FORM */
@@ -43,12 +41,7 @@ body {
   background: rgba(15, 23, 42, 0.95);
   padding: 20px;
   border-radius: 15px;
-
-  border: 1px solid rgba(255,255,255,0.08);
-
-  box-shadow:
-    0 12px 25px rgba(0,0,0,0.4),
-    inset 0 0 10px rgba(255,255,255,0.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
 }
 
 /* FIELDSET */
@@ -61,20 +54,8 @@ fieldset {
 }
 
 legend {
-  padding: 0 8px;
   color: #60a5fa;
   font-weight: bold;
-}
-
-/* TEXT */
-
-label {
-  display: block;
-  margin-bottom: 5px;
-}
-
-p {
-  margin: 10px 0;
 }
 
 /* INPUTS */
@@ -85,28 +66,26 @@ textarea {
   width: 100%;
   padding: 10px;
   margin-bottom: 15px;
-
   border: none;
   border-radius: 8px;
-
-  font-size: 1rem;
 }
 
-/* RADIO + CHECKBOX (IMPORTANT FIX) */
+/* 🔥 FIX FOR CHECKBOX + RADIO ALIGNMENT */
 
+label.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* remove default spacing that breaks alignment */
 input[type="checkbox"],
 input[type="radio"] {
   width: auto;
-  margin-right: 6px;
-}
-
-/* Make options compact */
-label:has(input[type="checkbox"]),
-label:has(input[type="radio"]) {
-  display: inline-flex;
-  align-items: center;
-  margin-right: 12px;
-  margin-bottom: 8px;
+  margin: 0;
+  transform: scale(1.1);
 }
 
 /* BUTTON */
@@ -114,17 +93,12 @@ label:has(input[type="radio"]) {
 button {
   width: 100%;
   padding: 12px;
-
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
   color: white;
-
   border: none;
   border-radius: 10px;
-
-  font-size: 1rem;
   cursor: pointer;
-
-  transition: 0.3s ease;
+  transition: 0.3s;
 }
 
 button:hover {
