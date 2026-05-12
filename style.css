@@ -7,6 +7,7 @@
 html, body {
   overflow-x: hidden;
 }
+
 /* BODY */
 
 body {
@@ -14,69 +15,66 @@ body {
   background: radial-gradient(circle at top, #1e293b, #020617);
   font-family: Arial, sans-serif;
   color: white;
-  padding: 40px 20px;
+  padding: 25px 15px;
 }
 
-/* HEADING */
+/* TITLE */
 
 #title {
   text-align: center;
-  font-size: 3rem;
-  margin-bottom: 15px;
-  letter-spacing: 2px;
-  text-shadow: 0 0 15px rgba(255,255,255,0.4);
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
 }
 
 #description {
   text-align: center;
-  max-width: 700px;
-  margin: 0 auto 40px;
+  max-width: 650px;
+  margin: 0 auto 25px;
   color: #cbd5e1;
-  line-height: 1.6;
-  font-size: 1.05rem;
+  line-height: 1.5;
 }
 
-/* FORM CONTAINER */
+/* FORM */
 
 #survey-form {
-  max-width: 700px;
+  max-width: 550px;
   margin: auto;
-  padding: 30px;
-  border-radius: 20px;
   background: rgba(15, 23, 42, 0.95);
+  padding: 20px;
+  border-radius: 15px;
 
-  border: 2px solid rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.08);
 
   box-shadow:
-    0 15px 35px rgba(0,0,0,0.45),
-    inset 0 0 15px rgba(255,255,255,0.03);
-
-  backdrop-filter: blur(8px);
+    0 12px 25px rgba(0,0,0,0.4),
+    inset 0 0 10px rgba(255,255,255,0.03);
 }
 
 /* FIELDSET */
 
 fieldset {
-  border: 2px solid rgba(255,255,255,0.12);
-  border-radius: 15px;
-  padding: 25px;
-  margin-bottom: 30px;
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
 }
 
 legend {
-  padding: 0 12px;
-  font-size: 1.2rem;
-  font-weight: bold;
+  padding: 0 8px;
   color: #60a5fa;
+  font-weight: bold;
 }
 
-/* LABELS */
+/* TEXT */
 
-label,
-p {
+label {
   display: block;
-  margin-bottom: 10px;
-  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+p {
+  margin: 10px 0;
 }
 
 /* INPUTS */
@@ -85,91 +83,50 @@ input,
 select,
 textarea {
   width: 100%;
-  padding: 12px 14px;
-  margin-top: 8px;
-  margin-bottom: 20px;
+  padding: 10px;
+  margin-bottom: 15px;
 
   border: none;
-  border-radius: 10px;
-
-  background: #e2e8f0;
-  color: #0f172a;
+  border-radius: 8px;
 
   font-size: 1rem;
-
-  transition: all 0.3s ease;
 }
 
-/* FOCUS EFFECT */
+/* RADIO + CHECKBOX (IMPORTANT FIX) */
 
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-
-  box-shadow:
-    0 0 12px rgba(37,99,235,0.7);
-
-  transform: scale(1.01);
-}
-
-/* RADIO + CHECKBOX */
-
-input[type="radio"],
-input[type="checkbox"] {
+input[type="checkbox"],
+input[type="radio"] {
   width: auto;
-  margin-right: 10px;
-  transform: scale(1.1);
+  margin-right: 6px;
 }
 
-/* TEXTAREA */
-
-textarea {
-  resize: vertical;
+/* Make options compact */
+label:has(input[type="checkbox"]),
+label:has(input[type="radio"]) {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 12px;
+  margin-bottom: 8px;
 }
 
 /* BUTTON */
 
 button {
   width: 100%;
-  padding: 14px;
-
-  border: none;
-  border-radius: 12px;
+  padding: 12px;
 
   background: linear-gradient(135deg, #2563eb, #1d4ed8);
-
   color: white;
-  font-size: 1rem;
-  font-weight: bold;
 
+  border: none;
+  border-radius: 10px;
+
+  font-size: 1rem;
   cursor: pointer;
 
-  transition: all 0.3s ease;
-
-  box-shadow:
-    0 8px 20px rgba(37,99,235,0.35);
+  transition: 0.3s ease;
 }
-
-/* BUTTON HOVER */
 
 button:hover {
-  transform: translateY(-4px);
-
-  box-shadow:
-    0 12px 25px rgba(37,99,235,0.45);
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-
-  #title {
-    font-size: 2.2rem;
-  }
-
-  #survey-form {
-    padding: 20px;
-  }
-
+  transform: translateY(-3px);
 }
